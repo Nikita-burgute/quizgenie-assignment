@@ -1,0 +1,119 @@
+/* Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    min-height: 100vh;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Wrapper */
+.wrapper {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #003f88;
+}
+
+header p {
+    font-weight: 300;
+    color: #555;
+}
+
+/* Cards */
+.form-card, .list-card {
+    background: #f0f7ff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #d2e6ff;
+}
+
+.form-card h2, .list-card h2 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    color: #0072ff;
+}
+
+/* Inputs */
+#itemForm input, #itemForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #aacfff;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* Add Button */
+#itemForm button {
+    width: 100%;
+    padding: 12px;
+    background: #0072ff;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+#itemForm button:hover {
+    background: #005dd4;
+}
+
+/* List */
+#items {
+    list-style: none;
+}
+
+#items li {
+    background: #e6f2ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #cfe3ff;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #ff4d4f;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #e60000;
+}
+
+/* Footer */
+footer {
+    color: white;
+    margin-top: 20px;
+}

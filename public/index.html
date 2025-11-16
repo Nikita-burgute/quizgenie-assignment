@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Items Manager</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>📦 Items Manager</h1>
+            <p>Create, View & Delete Items Easily</p>
+        </header>
+
+        <section class="form-card">
+            <h2>Add New Item</h2>
+            <form id="itemForm">
+                <input id="name" placeholder="Item Name" required />
+                <textarea id="description" placeholder="Description"></textarea>
+                <button type="submit">➕ Add Item</button>
+            </form>
+        </section>
+
+        <section class="list-card">
+            <h2>Items List</h2>
+            <ul id="items"></ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>Made with ❤️ Node.js, Express & MongoDB</p>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+</html>
